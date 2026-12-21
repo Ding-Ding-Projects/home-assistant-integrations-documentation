@@ -42,3 +42,9 @@ The home page introduces integration stories. The directory supports name, domai
 Run `python tools/check_coverage.py` to reconcile the three route sets, guide layout arrangements and reader controls with the domain inventory. The link verifier checks generated page links, fragments, local resources and form destinations.
 
 The [offline PDF](docs/downloads/integration-atlas-guide.pdf) is a concise edition with searchable domain entries. Rebuild it with `python tools/build_pdf.py` with ReportLab and either pypdf or Poppler installed. See [article refresh instructions](articles/README.md) for the source snapshot.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `ARTICLE-LICENSE.md`.
